@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Digital Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    h2 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 10px;
+    }
+    .project {
+      margin-bottom: 20px;
+    }
+    .project img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Digital Portfolio</h1>
+    <p>Welcome to my personal space</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <b>NithyaShree.k</b>, a passionate learner and developer. I love creating web projects and exploring new technologies.
+    “I am an web developer professional with a strong foundation in computer science and a passion for problem-solving through technology.”
+
+
+“I specialize in web development, web technologies, and IT solutions with a focus on efficiency and innovation.”
+
+
+“I am passionate about learning emerging technologies and applying them to create impactful digital solutions.”
+
+
+“I believe in continuous learning, teamwork, and adaptability as the keys to success in the web developing field.”
+
+
+“My goal is to contribute to innovative software projects that blend technical excellence with user-focused design.”</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python, Java</li>
+      <li>UI/UX Design</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <img src="C:\Users\ELCOT\Music\Downloads" alt="C:\Users\ELCOT\Music\Downloads">
+      <p>A responsive portfolio website built with HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="project">
+      <h3>Weather App</h3>
+      <img src="C:\Users\ELCOT\Music\Downloads" alt="C:\Users\ELCOT\Music\Downloads">
+      <p>An interactive weather application using API integration.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="example.com">n49525214@gmail.com</a></p>
+    <p>LinkedIn: <a href="http//linkedin.com" target="_blank">https://www.linkedin.com/in/nithya</a></p>
+     <p>Reach out it you'd like to collabrate, learn adout software developer feild, or invite me for event, coaching, or traning.</p>
+     <form id="contactForm" onsubmit="submitForm(event)">
+       <input type="text" placeholder="Your Name" required/>
+       <input type="email" placeholder="Your Email" required/>
+       <textarea placeholder="Your Message" rows="5" required></textarea>
+       <button type="submit"> Sent Message</button>
+     </form>
+     <p id="success-message">✅ Message sent successfully!</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 NithyaShree All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
